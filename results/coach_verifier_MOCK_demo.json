@@ -1,0 +1,19 @@
+{
+ "setting": "OFFLINE DEMO with a deliberately sloppy mock (not a Gemini measurement)",
+ "stats": {
+  "requests": 117,
+  "llm_calls": 227,
+  "rejected": 215,
+  "fallback_template": 105,
+  "first_pass_ok": 7,
+  "repaired_ok": 5,
+  "template_or_correct": 1
+ },
+ "faithfulness": {
+  "requests": 117,
+  "llm_calls": 227,
+  "first_pass_faithful": 0.05982905982905983,
+  "faithful_after_repair": 0.10256410256410256,
+  "fallback_rate": 0.8974358974358975
+ }
+}

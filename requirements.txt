@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+matplotlib
+opencv-python
+mediapipe
+google-genai
+python-dotenv
+# GPU (RTX 50-series needs a CUDA >= 12.8 build; install separately BEFORE the rest if you want the GPU models):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128

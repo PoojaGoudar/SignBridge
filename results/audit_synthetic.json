@@ -1,0 +1,20 @@
+{
+ "n_rows": 7488,
+ "n_used": 7488,
+ "1nn_acc_random_split": 0.9902,
+ "nn_dist_test_to_train_quantiles": {
+  "5": 2.5208,
+  "25": 3.26,
+  "50": 3.8899,
+  "75": 4.7843,
+  "95": 6.3682
+ },
+ "order_autocorr_ratio": 0.587,
+ "1nn_acc_block_split": 0.9444,
+ "nn_dist_block_median": 5.302,
+ "memorisation_gap_pts": 4.58,
+ "n_groups": 6,
+ "1nn_acc_group_split": 0.9271,
+ "verdict": "Rows look capture-ordered (consecutive frames are near-duplicates); random-split accuracy is inflated by frame leakage. Use block/group splits. Large memorisation gap.",
+ "_note": "SYNTHETIC smoke test"
+}

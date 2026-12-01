@@ -1,0 +1,1 @@
+Copy your existing MediaPipe file here as models/hand_landmarker.task (same file the original project used).
